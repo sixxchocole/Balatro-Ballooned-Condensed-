@@ -1,0 +1,11 @@
+{
+  "id": "BalatroBallooned - Condensed",
+  "name": "Balatro Ballooned - Condensed",
+  "display_name": "Ballooned - Condensed",
+  "author": ["Dan"],
+  "description": "Ballooned is a custom Balatro expansion focused on introducing new mechanics, unusual synergies and alternative ways to approach a run. There's a mixture of straightforward additions, experimental effects and interconnected systems designed to create entirely new strategies.",
+  "prefix": "dj",
+  "main_file": "main.lua",
+  "priority": 0,
+  "version": "0.1.0"
+}
